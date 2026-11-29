@@ -1,6 +1,6 @@
 # Prise en main
 
-Cette prise en main occupe la première heure du jour 1. Un membre de chaque équipe crée le dépôt à l'étape 2, et chacun fait les autres étapes sur son propre poste. Vous avez terminé quand `make check` n'affiche plus que des lignes `OK`.
+Cette prise en main suit l'ouverture du module, le premier matin, et prend environ une heure. Un membre de chaque équipe crée le dépôt à l'étape 2, et chacun fait les autres étapes sur son propre poste. Vous avez terminé quand `make check` n'affiche plus que des lignes `OK`.
 
 ## 1. Les comptes
 

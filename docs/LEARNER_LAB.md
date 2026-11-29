@@ -43,4 +43,4 @@ Ne choisissez jamais **Reset**. Ce bouton efface définitivement tout votre comp
 
 1. Lancez `tofu destroy` dès que votre infrastructure est décrite en code. Avant cela, supprimez vos ressources à la main.
 2. Vérifiez dans la console qu'il ne reste ni instance, ni répartiteur de charge, ni base de données, ni passerelle NAT, ni adresse IP élastique.
-3. Regardez le budget restant sur la page du Learner Lab, en gardant en tête qu'il n'est pas mis à jour en temps réel (entre 6 à 8 heures de délai).
+3. Regardez le budget restant sur la page du Learner Lab, en gardant en tête qu'il n'est pas mis à jour en temps réel (entre 6 et 8 heures de délai).

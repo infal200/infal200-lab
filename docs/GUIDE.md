@@ -50,6 +50,10 @@ En revue comme lors de la présentation finale, les questions s'adressent à une
 
 Chacun committe sous son propre nom, pour que l'historique du dépôt montre qui a fait quoi. Et n'hésitez pas à aider les autres équipes, l'entraide est la bienvenue.
 
+### Quand vous bloquez
+
+Bloquer fait partie du travail, et savoir se débloquer est ce que ce module veut vous apprendre. Lisez le message d'erreur en entier, puis la documentation officielle de l'outil concerné. Si c'est une notion qui vous manque, le parcours Cloud Foundations a un module et souvent un lab guidé pour chaque thème, et le README du dépôt indique lequel ouvrir pour chaque mission. Si vous restez bloqués, appelez le formateur avec le message d'erreur exact et ce que vous avez déjà essayé.
+
 ### Travailler à plusieurs sur AWS
 
 Il n'existe pas de compte AWS d'équipe. Chacun a le sien, et personne ne prête ses identifiants à un coéquipier. Ce que vous partagez, c'est le dépôt.
@@ -102,9 +106,9 @@ Chaque mission part d'un besoin de Logisud, suivi de ce que vous devrez pouvoir 
 
 ### Mission 1 : conteneuriser l'application (jour 1, matin)
 
-Installer l'application sur un poste prend des heures, et personne ne peut garantir que ce qui tourne en production est bien ce qui a été testé. Logisud voudrait pouvoir lancer l'application et sa base n'importe où, en une seule commande, avec les données actuelles. Elle voudrait aussi une image unique, sûre et légère, qu'on puisse déployer telle quelle dans le cloud.
+Installer l'application sur un poste prend des heures, et personne ne peut garantir que ce qui tourne en production est bien ce qui a été testé. Logisud voudrait pouvoir lancer l'application et sa base n'importe où, en une seule commande, avec les données actuelles, et que l'application reparte d'elle-même si elle s'arrête. Elle voudrait aussi une image unique, sûre et légère, qu'on puisse déployer telle quelle dans le cloud.
 
-En revue, montrez l'application qui tourne sur vos postes avec les données du dump, et qui retrouve ses données et ses photos après un redémarrage. Votre image doit être publiée dans un registre d'où vos serveurs pourront la récupérer.
+En revue, montrez l'application qui tourne sur vos postes avec les données du dump, qui retrouve ses données et ses photos après un redémarrage, et qui repart seule quand son processus s'arrête. Votre image doit être publiée dans un registre d'où vos serveurs pourront la récupérer.
 
 ### Mission 2 : un serveur dans le cloud (jour 1, après-midi)
 

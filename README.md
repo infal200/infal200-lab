@@ -21,18 +21,18 @@ Le guide du module, [docs/GUIDE.md](docs/GUIDE.md), fait référence pour les mi
 
 ## Les missions
 
-| # | Mission | Quand |
-| --- | --- | --- |
-| 1 | Conteneuriser l'application | Jour 1, matin |
-| 2 | Un serveur dans le cloud | Jour 1, après-midi |
-| 3 | Le réseau | Jour 2, matin |
-| 4 | L'élasticité | Jour 2, après-midi |
-| 5 | Le serverless | Jour 2, fin d'après-midi |
-| 6 | Les données managées | Jour 3, matin |
-| 7 | L'infrastructure en code | Jour 3, après-midi, à terminer pendant l'intersession |
-| 8 | La migration | Jour 4, matin |
-| 9 | L'observabilité | Jour 4, après-midi |
-| 10 | FinOps | Jour 5, matin |
+| # | Mission | Quand | Pour combler une lacune |
+| --- | --- | --- | --- |
+| 1 | Conteneuriser l'application | Jour 1, matin | [Documentation de Docker](https://docs.docker.com/get-started/) |
+| 2 | Un serveur dans le cloud | Jour 1, après-midi | Cloud Foundations, module Calcul |
+| 3 | Le réseau | Jour 2, matin | Cloud Foundations, module Mise en réseau |
+| 4 | L'élasticité | Jour 2, après-midi | Cloud Foundations, module Mise à l'échelle automatique et surveillance |
+| 5 | Le serverless | Jour 2, fin d'après-midi | Cloud Foundations, module Calcul (partie Lambda) |
+| 6 | Les données managées | Jour 3, matin | Cloud Foundations, modules Stockage et Bases de données |
+| 7 | L'infrastructure en code | Jour 3, après-midi, à terminer pendant l'intersession | [Documentation d'OpenTofu](https://opentofu.org/docs/) |
+| 8 | La migration | Jour 4, matin | [Les stratégies de migration d'AWS](https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html) |
+| 9 | L'observabilité | Jour 4, après-midi | Cloud Foundations, module Mise à l'échelle automatique et surveillance |
+| 10 | FinOps | Jour 5, matin | Cloud Foundations, module Économie et facturation |
 
 ## Le dépôt
 
