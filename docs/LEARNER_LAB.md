@@ -34,6 +34,7 @@ Ne choisissez jamais **Reset**. Ce bouton efface définitivement tout votre comp
 | RDS jusqu'à `db.t3.medium`, sans Multi-AZ | `db.t3.micro` dans une seule zone suffit |
 | 50 $ de crédits par étudiant | Chacun a son propre compte et son propre budget, affiché sous la forme « Used $X of $50 ». Si ce budget est épuisé, le compte est supprimé avec tout ce qu'il contient |
 | Une paire de clés `vockey` existe déjà dans `us-east-1` | Sa clé privée se trouve sous **AWS Details** |
+| Le compte contient déjà des ressources du Learner Lab : fonctions Lambda, règles EventBridge, rôles | N'y touchez pas, même pour faire le ménage : le lab en a besoin |
 | D'autres restrictions ne sont écrites nulle part | Un outil comme OpenTofu peut échouer là où la console réussit. Lisez bien les messages d'erreur. |
 
 ## Le budget
